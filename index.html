@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>我的 AI 导航站</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 40px 20px;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        .header {
+            text-align: center;
+            color: white;
+            margin-bottom: 40px;
+        }
+        .header h1 {
+            font-size: 48px;
+            margin-bottom: 10px;
+        }
+        .header p {
+            font-size: 18px;
+            opacity: 0.9;
+        }
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 20px;
+        }
+        .card {
+            background: white;
+            border-radius: 12px;
+            padding: 25px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+            transition: transform 0.3s;
+        }
+        .card:hover {
+            transform: translateY(-5px);
+        }
+        .card h3 {
+            color: #667eea;
+            margin-bottom: 10px;
+            font-size: 20px;
+        }
+        .card p {
+            color: #666;
+            margin-bottom: 15px;
+            line-height: 1.6;
+        }
+        .card a {
+            display: inline-block;
+            padding: 8px 20px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            text-decoration: none;
+            border-radius: 20px;
+            font-weight: 500;
+            transition: all 0.3s;
+        }
+        .card a:hover {
+            box-shadow: 0 5px 15px rgba(102, 126, 234, 0.4);
+        }
+        .footer {
+            text-align: center;
+            color: white;
+            margin-top: 40px;
+            opacity: 0.8;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🚀 我的 AI 导航站</h1>
+            <p>精选优质 AI 工具，提升工作效率</p>
+        </div>
+
+        <div class="grid">
+            <div class="card">
+                <h3>🤖 DeepSeek</h3>
+                <p>国产最强 AI 大模型，免费使用，支持写作、编程、分析等多种能力。</p>
+                <a href="https://www.deepseek.com/" target="_blank">访问 →</a>
+            </div>
+
+            <div class="card">
+                <h3>💬 Kimi Chat</h3>
+                <p>月之暗面出品，免费 AI 助手，擅长长文本处理和多轮对话。</p>
+                <a href="https://kimi.moonshot.cn/" target="_blank">访问 →</a>
+            </div>
+
+            <div class="card">
+                <h3>🎨 Midjourney</h3>
+                <p>最强 AI 绘画工具，输入文字即可生成精美图片。</p>
+                <a href="https://www.midjourney.com/" target="_blank">访问 →</a>
+            </div>
+
+            <div class="card">
+                <h3>📝 讯飞星火</h3>
+                <p>科大讯飞出品，免费 AI 写作助手，支持多种文体创作。</p>
+                <a href="https://xinghuo.xfyun.cn/" target="_blank">访问 →</a>
+            </div>
+
+            <div class="card">
+                <h3>🎬 剪映</h3>
+                <p>抖音官方剪辑工具，AI 字幕、智能抠图、美颜等功能。</p>
+                <a href="https://lv.ulikecam.com/" target="_blank">访问 →</a>
+            </div>
+
+            <div class="card">
+                <h3>📊 ChatGPT</h3>
+                <p>OpenAI 出品，全球最流行的 AI 对话助手。</p>
+                <a href="https://chat.openai.com/" target="_blank">访问 →</a>
+            </div>
+
+            <div class="card">
+                <h3>🔍 通义千问</h3>
+                <p>阿里巴巴出品，免费 AI 大模型，支持多模态处理。</p>
+                <a href="https://tongyi.aliyun.com/" target="_blank">访问 →</a>
+            </div>
+
+            <div class="card">
+                <h3>📚 智谱清言</h3>
+                <p>清华智谱出品，免费 AI 助手，支持写作、绘画、编程等。</p>
+                <a href="https://chatglm.cn/" target="_blank">访问 →</a>
+            </div>
+
+            <div class="card">
+                <h3>🎵 谱乐 AI</h3>
+                <p>免费 AI 音乐生成工具，输入文字即可创作音乐。</p>
+                <a href="https://app.yourmusic.fun/" target="_blank">访问 →</a>
+            </div>
+        </div>
+
+        <div class="footer">
+            <p>© 2026 我的 AI 导航站 | 用 Docker 一键部署</p>
+            <p>🐳 Powered by Docker + Nginx</p>
+        </div>
+    </div>
+</body>
+</html>
